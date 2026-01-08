@@ -1,0 +1,3 @@
+common --genrule_strategy=linux-sandbox
+common --spawn_strategy=linux-sandbox
+common --strategy=linux-sandbox

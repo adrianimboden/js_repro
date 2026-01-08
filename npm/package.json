@@ -1,0 +1,14 @@
+{
+  "name": "test",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@10.18.1",
+  "pnpm": {
+    "onlyBuiltDependencies": []
+  },
+  "type": "module",
+  "devDependencies": {},
+  "dependencies": {
+    "prettier": "^3.2.5"
+  }
+}
